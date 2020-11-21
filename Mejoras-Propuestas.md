@@ -3,6 +3,7 @@ El buscaminas ahora cuenta con el componente propio **"cronometro"** que previam
 Cuando el usuario pulse al botón de empezar, el tiempo empezara a contar y cuando el usuario gane
 o pierda la partida el contador parara, si reiniciamos la partida el contador se reinicia a 0 y 
 volveremos a tener que pulsar el botón de empezar para que el cronometro comience la cuenta de 0.
+
 [![crono.png](https://i.postimg.cc/SNgXZypF/crono.png)](https://postimg.cc/xcbT8VCt)<br>
 
 Otras dos pequeñas mejorar que he añadido son iconos que aparecen, una carita feliz cuando ganamos la partida (es decir llegamos a 80 puntos) que aparece en el botón de empezar la partida y otro icono de
