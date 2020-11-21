@@ -5,6 +5,6 @@
 [![buscaminas.png](https://i.postimg.cc/pVFTxWvt/buscaminas.png)](https://postimg.cc/z3q5F13d)
 
 ## Contenidos de la Wiki del buscaminas:
-* 
+* [Manual de Usuario](https://github.com/igile02/3-Base-Buscaminas-Github/wiki/Manual-de-Instalaci%C3%B3n)
 * 
 * 
