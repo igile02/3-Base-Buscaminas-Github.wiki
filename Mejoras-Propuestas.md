@@ -1,5 +1,5 @@
 ### Las mejoras que he añadido a mi proyecto son las siguientes:<br>
-El buscaminas ahora cuenta con el componente propio **"cronometro"** que previamente habíamos creado en clase,este componente funciona de la siguiente manera:<br>
+El buscaminas ahora cuenta con el componente propio **"cronometro"** que previamente habíamos creado en clase, este componente funciona de la siguiente manera:<br>
 Cuando el usuario pulse al botón de empezar, el tiempo empezara a contar y cuando el usuario gane
 o pierda la partida el contador parara, si reiniciamos la partida el contador se reinicia a 0 y 
 volveremos a tener que pulsar el botón de empezar para que el cronometro comience la cuenta de 0.
